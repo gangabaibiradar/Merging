@@ -1,1 +1,1 @@
-print("This is merging file1")
+print("This is merging file1 into master")
